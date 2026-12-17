@@ -1,0 +1,18 @@
+{
+  "name": "w0027-hone-and-edge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design stock knife shop site with knife catalogue, sharpening guide, shop visit details, journal, and a blade tray.",
+  "scripts": {
+    "serve": "python3 -m http.server 4336 --bind 127.0.0.1",
+    "render:items": "node scripts/tools/render-items.js && python3 scripts/tools/optimize-items.py",
+    "test": "playwright test --config tests/playwright.config.js",
+    "test:headed": "playwright test --config tests/playwright.config.js --headed"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "three": "0.187.0"
+  },
+  "author": "gtkrshnaaa"
+}
