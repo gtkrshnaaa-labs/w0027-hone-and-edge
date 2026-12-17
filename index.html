@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="./" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hone &amp; Edge Knife Shop | Japanese kitchen knife and sharpening shop</title>
+    <meta name="description" content="Design stock knife shop site with knife catalogue, sharpening guide, shop visit details, journal, and a blade tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="home" data-nav="home">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+<main id="main-content" class="page-main" tabindex="-1">
+  <section class="he-hero" aria-labelledby="hero-title">
+    <div class="he-hero__copy">
+      <p class="he-hero__index" aria-hidden="true">01 / KITCHEN CUTLERY</p>
+      <p class="eyebrow">Knife shop and sharpening bench</p>
+      <h1 id="hero-title">A sharp knife is a quiet tool.</h1>
+      <p class="lede">Hone &amp; Edge stocks a small wall of Japanese kitchen knives, chosen for geometry, steel, and balance, plus the stones and advice to keep them cutting.</p>
+      <div class="hero__actions"><a class="btn btn--primary" href="pages/knives.html">See the knife wall</a><a class="btn btn--ghost" href="pages/sharpening.html">Read the sharpening guide</a></div>
+    </div>
+    <figure class="he-hero__media" style="--tint: #dde1e3">
+      <span class="he-hero__tag">Front rail</span>
+      <img src="assets/images/items/gyuto-210.png" alt="Gyuto 210" width="720" height="720" decoding="async" />
+      <figcaption><strong>Gyuto 210</strong><span>House pick</span></figcaption>
+    </figure>
+  </section>
+  <section class="he-ruler" aria-label="Shop standards">
+    <div><span>01</span><strong>HRC 61</strong><small>Hardened carbon core</small></div>
+    <div><span>02</span><strong>15°</strong><small>Per side, hand finished</small></div>
+    <div><span>03</span><strong>Free</strong><small>First sharpen at the counter</small></div>
+    <div><span>04</span><strong>In hand</strong><small>Every knife tested on the board</small></div>
+  </section>
+  <section class="he-featured" aria-labelledby="featured-title">
+    <div class="he-featured__head"><div><p class="eyebrow">On the wall</p><h2 id="featured-title">Three blades on the front rail.</h2></div><a class="text-link" href="pages/knives.html">See the whole wall</a></div>
+    <div id="featured-grid" class="item-grid item-grid--three"></div>
+  </section>
+  <section class="he-stones" aria-labelledby="he-stones-title">
+    <div class="he-stones__head"><p class="eyebrow">On the stone bench</p><h2 id="he-stones-title">Three grits. One steady hand.</h2></div>
+    <ol class="he-stones__list">
+      <li><span>400</span><div><h3>Repair</h3><p>Coarse stone for chips and setting a new bevel. Light pressure, let the stone cut.</p></div></li>
+      <li><span>1000</span><div><h3>Sharpen</h3><p>The everyday stone. Raise a burr on both sides, then alternate until the edge is clean.</p></div></li>
+      <li><span>6000</span><div><h3>Polish</h3><p>A quick finish for slicing knives. Two light passes and a wipe with a dry cloth.</p></div></li>
+    </ol>
+  </section>
+  <section class="he-ethos" aria-labelledby="he-ethos-title">
+    <p class="eyebrow">Shop note</p>
+    <blockquote id="he-ethos-title">Geometry first, then the name on the blade.</blockquote>
+    <div><p>We test every knife on onions, carrots, and a ripe tomato before it earns a peg on the wall. A good blade should feel calm in the hand and steer through food without fighting back.</p><a class="text-link" href="pages/journal.html">Read the bench journal</a></div>
+  </section>
+  <section class="he-journal" aria-labelledby="home-journal-title">
+    <div class="section-heading"><div><p class="eyebrow">Bench journal</p><h2 id="home-journal-title">Notes on steel, edges, and kitchen work.</h2></div><a class="text-link" href="pages/journal.html">Read the bench journal</a></div>
+    <div id="journal-preview" class="journal-preview"></div>
+  </section>
+  <section class="he-visit" aria-labelledby="visit-title">
+    <div class="he-visit__copy"><p class="eyebrow">At the counter</p><h2 id="visit-title">Bring your knife to the counter for a hand check.</h2><p>We look at the edge under a light, check the handle, and show you the right stone before you buy anything.</p></div>
+    <div class="he-visit__meta"><div><span>Shop</span><strong>Tue to Sat, 11:00-18:00</strong></div><div><span>Sharpening</span><strong>Drop-off at the counter</strong></div><a class="btn btn--primary btn--sm" href="pages/visit.html">Plan your visit</a></div>
+  </section>
+</main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
