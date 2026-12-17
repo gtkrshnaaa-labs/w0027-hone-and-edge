@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T02:16:53.100212Z",
+  "project": "Hone & Edge Knife Shop",
+  "packages": [
+    {
+      "id": "task-002-hone-and-edge",
+      "path": "tasks/task-002-hone-and-edge",
+      "revision": 1,
+      "score": 100,
+      "evidence": "17/17",
+      "seal": "a1fa1d9c1225efc331c13b471b407d5b7316cd90234bf65a248250e6759e14b1"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 17,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "b9907d00141bd54e582735a3b5f65942d2fb5f2a315b55a7d62dd4dc2f599620"
+}

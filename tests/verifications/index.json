@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Hone & Edge Knife Shop",
+  "updated_at": "2026-12-17T02:16:53.100212Z",
+  "packages": [
+    {
+      "id": "task-002-hone-and-edge",
+      "path": "tasks/task-002-hone-and-edge",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "a1fa1d9c1225efc331c13b471b407d5b7316cd90234bf65a248250e6759e14b1"
+    }
+  ]
+}
